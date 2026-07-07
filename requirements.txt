@@ -1,0 +1,10 @@
+seaborn
+matplotlib
+pandas
+numpy
+scikit-learn
+nltk
+fastapi
+uvicorn
+streamlit
+python-dotenv
